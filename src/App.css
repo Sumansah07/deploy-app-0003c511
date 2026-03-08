@@ -1,0 +1,74 @@
+.calculator {
+      background: #1c1c1c;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      width: 320px;
+    }
+
+    .display {
+      background: #1c1c1c;
+      color: white;
+      font-size: 3rem;
+      font-weight: 300;
+      text-align: right;
+      padding: 20px 10px;
+      margin-bottom: 10px;
+      min-height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      overflow: hidden;
+      word-wrap: break-word;
+      word-break: break-all;
+    }
+
+    .keypad {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .btn:hover {
+      opacity: 0.8;
+    }
+
+    .btn:active {
+      transform: scale(0.95);
+    }
+
+    .btn.number {
+      background: #333333;
+      color: white;
+    }
+
+    .btn.function {
+      background: #a5a5a5;
+      color: #1c1c1c;
+    }
+
+    .btn.operator {
+      background: #ff9f0c;
+      color: white;
+    }
+
+    .btn.zero {
+      grid-column: span 2;
+      width: 100%;
+      border-radius: 30px;
+      justify-content: flex-start;
+      padding-left: 25px;
+    }
